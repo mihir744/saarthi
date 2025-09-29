@@ -1,0 +1,128 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 48 20% 98%;
+    --foreground: 25 30% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 25 30% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 25 30% 15%;
+
+    --primary: 138 76% 28%;
+    --primary-foreground: 0 0% 98%;
+
+    --secondary: 35 40% 85%;
+    --secondary-foreground: 25 30% 15%;
+
+    --muted: 48 15% 95%;
+    --muted-foreground: 25 15% 45%;
+
+    --accent: 28 85% 65%;
+    --accent-foreground: 0 0% 98%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 35 20% 88%;
+    --input: 35 20% 88%;
+    --ring: 138 76% 28%;
+
+    --radius: 0.75rem;
+
+    /* Jharkhand Tourism Brand Colors */
+    --forest-primary: 138 76% 28%;
+    --forest-light: 138 60% 45%;
+    --earth-brown: 25 65% 35%;
+    --earth-light: 35 40% 85%;
+    --sunset-orange: 28 85% 65%;
+    --waterfall-blue: 200 85% 55%;
+    --tribal-gold: 45 90% 60%;
+
+    /* Gradients */
+    --gradient-hero: linear-gradient(135deg, hsl(var(--forest-primary)), hsl(var(--earth-brown)));
+    --gradient-card: linear-gradient(145deg, hsl(var(--background)), hsl(var(--earth-light)));
+    --gradient-accent: linear-gradient(90deg, hsl(var(--sunset-orange)), hsl(var(--tribal-gold)));
+
+    /* Shadows */
+    --shadow-soft: 0 4px 20px hsl(var(--forest-primary) / 0.1);
+    --shadow-elevated: 0 10px 40px hsl(var(--forest-primary) / 0.15);
+    --shadow-glow: 0 0 30px hsl(var(--sunset-orange) / 0.3);
+
+    /* Animations */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-bounce: all 0.5s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 25 30% 8%;
+    --foreground: 48 20% 95%;
+
+    --card: 25 25% 12%;
+    --card-foreground: 48 20% 95%;
+
+    --popover: 25 25% 12%;
+    --popover-foreground: 48 20% 95%;
+
+    --primary: 138 65% 45%;
+    --primary-foreground: 25 30% 8%;
+
+    --secondary: 25 20% 18%;
+    --secondary-foreground: 48 20% 95%;
+
+    --muted: 25 20% 18%;
+    --muted-foreground: 48 10% 65%;
+
+    --accent: 28 75% 55%;
+    --accent-foreground: 25 30% 8%;
+
+    --destructive: 0 62.8% 50%;
+    --destructive-foreground: 48 20% 95%;
+
+    --border: 25 20% 20%;
+    --input: 25 20% 20%;
+    --ring: 138 65% 45%;
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
